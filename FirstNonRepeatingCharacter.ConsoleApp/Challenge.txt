@@ -1,0 +1,22 @@
+﻿
+Level 2 – Algorithms and data structures
+
+These challenges test problem-solving rather than framework knowledge.
+
+Challenge 5: First non-repeating character
+-------------------------------------------
+Intermediate
+
+Given:
+string input = "swiss";
+
+Return the first character that appears only once.
+
+Expected:
+w
+
+
+Requirements:
+- Case-insensitive comparison.
+- Handle empty strings.
+- Aim for O(n) time complexity.
