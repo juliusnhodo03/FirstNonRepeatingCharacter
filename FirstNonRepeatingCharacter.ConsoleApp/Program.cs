@@ -22,7 +22,7 @@ using System.Linq;
 
 Console.WriteLine("========== SOLUTION 1: LINQ (INTERMEDIATE) ==========");
 
-var input = "swiSS";
+var input = "swiss";
 
 var firstUniqueCharacter = input
     .GroupBy(character => char.ToLowerInvariant(character))
